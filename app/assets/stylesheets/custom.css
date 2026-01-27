@@ -1,0 +1,214 @@
+:root {
+  --connecting-height: 357px;
+}
+
+.my-container {
+  max-width: 1400px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+}
+
+.nav-link {
+  color: black !important;
+}
+
+.icon{ 
+  max-width: 40px;
+  max-height: 40px;
+}
+
+.md-icon{ 
+  max-width: 60px;
+  max-height: 60px;
+}
+
+.fs-40{
+  font-size: 40px !important;
+}
+
+.bg-primary{
+  background-color: #FFF3E3 !important;
+}
+
+.drop-cap-letter {
+  font-weight: 400;
+  font-size: 6rem;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  float: left;
+  margin-right: 0.5rem;
+}
+
+
+.connecting-block {
+  min-height: var(--connecting-height) !important;
+}
+
+.dog-block {
+  height: calc(var(--connecting-height) * 0.50) !important;
+  max-height: 178px !important;
+}
+
+.animal {
+  z-index: 10 !important;
+}
+
+
+.why-us-title {
+  font-family: 'Arsenal-Bold';
+  font-size: 14rem;
+  line-height: 14rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  position: relative;
+  z-index: 2; /* Поверх котика */
+}
+
+.us {
+  line-height: 20rem !important;
+}
+
+.why-us-block {
+  position: relative;
+  min-height: 400px;
+}
+
+.cat-bg {
+  z-index: 1;
+  pointer-events: none;
+  
+  --cat-top: 20%;
+  --cat-right: 60%;
+  --cat-width: 30%;
+  
+  top: var(--cat-top);
+  right: var(--cat-right);
+  width: var(--cat-width);
+}
+
+.positioned-list {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  top: 40%;
+  left: 50%;
+  right: var(--list-right, auto);
+  bottom: var(--list-bottom, auto);
+  width: var(--list-width, auto);
+  max-width: 35%;
+  opacity: var(--list-opacity, 1);
+}
+
+.f-bold{
+  font-family: 'Arsenal-Bold';
+}
+
+.rabbit {
+  max-width: 380px;
+}
+
+.important-block {
+  min-height: 520px;
+}
+
+.post-body {
+  /* max-width: 45%; */
+}
+
+.offer-created-at {
+  rotate: -90deg !important;
+  max-width: 40px;
+}
+
+.post-animal{
+  max-height: 100%;
+  max-height: 250px;
+}
+
+
+
+
+/* Стили для кролика */
+.card-top-image {
+  width: 100%;
+  height: auto;
+
+}
+
+/* Эффект при наведении на кнопку */
+.hover-lift {
+  transition: all 0.2s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+  background-color: #333 !important;
+}
+
+/* Адаптивность текста */
+@media (max-width: 768px) {
+  .fs-1 { font-size: 2rem !important; }
+  .fs-4 { font-size: 1.25rem !important; }
+}
+
+/* .h-100 {
+  display: flex;
+  flex-direction: column;
+} */
+
+.card-body {
+  flex-grow: 1;
+}
+
+.offer-attributes {
+  color: #FF9500 !important;
+  min-height: 65px;
+}
+
+.offer-arrow {
+  max-width: 60px;
+}
+
+
+.offer-image-wrapper {
+  max-height: 329px;
+  height: 329px;
+  overflow: hidden;
+}
+
+/* Вертикальная этикетка */
+.vertical-label {
+  width: 40px; 
+}
+
+.vertical-label-content {
+  writing-mode: vertical-rl; /* Вертикальный текст */
+  transform: rotate(180deg); /* Читаем снизу вверх */
+  width: 100% !important;
+}
+
+.vertical-label-text {
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  padding: 15px 10px;
+  text-align: center;
+}
+
+/* Для адаптивности */
+@media (max-width: 768px) {
+  .vertical-label {
+    width: 30px;
+  }
+  
+  .vertical-label-text {
+    font-size: 0.8rem;
+    padding: 10px 3px;
+  }
+  
+  .card.ms-4 {
+    margin-left: 35px !important; /* Меньший отступ на мобилках */
+  }
+}

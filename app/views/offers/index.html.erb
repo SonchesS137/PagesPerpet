@@ -1,0 +1,13 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Объявления" %>
+
+<div class="text-center my-5">
+    <h1 class="fs-40">-ОБЪЯВЛЕНИЯ-</h1>
+</div>
+
+<div id="offers" class="row">
+  <%= render @offers %>
+</div>
+
+<%= link_to "New post", new_offer_path %>
